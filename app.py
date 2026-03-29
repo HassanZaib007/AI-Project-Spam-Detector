@@ -35,7 +35,7 @@ def clean_and_process_text(text_input):
     return " ".join(y)
 
 tfidf = pickle.load(open('vectorizer.pkl', 'rb'))
-model = pickle.load(open('model.pkl', 'rb'))
+model = pickle.load(open('spam_model.pkl', 'rb'))
 
 st.title('AI Message & Email Spam Detector')
 user_input = st.text_area('Enter the message to classify')
